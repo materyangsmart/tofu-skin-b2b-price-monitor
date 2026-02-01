@@ -203,3 +203,19 @@
 - [x] 定义启用价差空间的数据门槛：≥168条可比记录 + Tier2可比率≥70%
 - [x] 创建calculate_region_score_v3_final.mjs脚本
 - [x] 验证：Score_v1和Score_v2分开输出，缺失时显示提示
+
+## 人工导出价格方案（2026-02-01）
+
+### 背景
+所有B端垂直平台（望家欢/菜亿箩/美菜/快驴）暂时无法通过API/爬虫自动获取数据，需要采用人工导出方式。
+
+### 第一批接入平台
+- [ ] 望家欢（全国性，优先级最高）
+- [ ] 美菜（全国性，优先级高）
+
+### 任务清单
+- [ ] 创建Excel导入模板（data/manual_import_template.xlsx）
+- [ ] 创建导入脚本（scripts/import_manual_prices.mjs）
+- [ ] 创建导入操作手册（docs/MANUAL_IMPORT_GUIDE.md）
+- [ ] 验证：导入1天数据，检查数据质量
+- [ ] 推送到GitHub仓库（通过Manus Management UI）
