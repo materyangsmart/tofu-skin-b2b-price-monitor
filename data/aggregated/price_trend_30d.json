@@ -1,0 +1,1730 @@
+[
+  {
+    "skuId": 1,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.2825,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 1,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.950667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 1,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.869,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 1,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.042,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 1,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.878182,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 1,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.911429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 1,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.333,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 1,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.091667,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 1,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.143333,
+    "sampleCount": 24
+  },
+  {
+    "skuId": 1,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.075385,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 1,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.996,
+    "sampleCount": 30
+  },
+  {
+    "skuId": 1,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.588333,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 1,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.343846,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 1,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.023636,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 1,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.370769,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 1,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.176,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 1,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.828182,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 1,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.797,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 2,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.152,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 2,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.180833,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 2,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.892,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 2,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.560833,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 2,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.151429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 2,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.1,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 2,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.314167,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 2,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.782,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 2,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.95,
+    "sampleCount": 26
+  },
+  {
+    "skuId": 2,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.757692,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 2,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.033077,
+    "sampleCount": 26
+  },
+  {
+    "skuId": 2,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.644,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 2,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.835,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 2,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.676,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 2,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.122727,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 2,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.547,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 2,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.465,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 2,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.746429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 3,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.458182,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 3,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.859286,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 3,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.98,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 3,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.868,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 3,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.355,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 3,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.016154,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 3,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.297,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 3,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.018667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 3,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.294286,
+    "sampleCount": 28
+  },
+  {
+    "skuId": 3,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.510769,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 3,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.637273,
+    "sampleCount": 22
+  },
+  {
+    "skuId": 3,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.000833,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 3,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.094167,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 3,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.59,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 3,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.150909,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 3,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.508667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 3,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.2325,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 3,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.963333,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 4,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.12,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 4,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.985,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 4,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.364545,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 4,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.955833,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 4,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.121333,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 4,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.049231,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 4,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.392143,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 4,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.28,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 4,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.113571,
+    "sampleCount": 28
+  },
+  {
+    "skuId": 4,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.531667,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 4,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.779091,
+    "sampleCount": 22
+  },
+  {
+    "skuId": 4,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.009,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 4,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.372667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 4,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.378182,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 4,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.319286,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 4,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.850833,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 4,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.56,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 4,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.818667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 5,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.363333,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 5,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.059333,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 5,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.495,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 5,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.413077,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 5,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.158462,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 5,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.027,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 5,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.034167,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 5,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.216364,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 5,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.629286,
+    "sampleCount": 28
+  },
+  {
+    "skuId": 5,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.62,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 5,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.851818,
+    "sampleCount": 22
+  },
+  {
+    "skuId": 5,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.605714,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 5,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.944167,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 5,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.488,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 5,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.841667,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 5,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.347273,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 5,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.897333,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 5,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.476429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 6,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.255833,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 6,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.718571,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 6,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.501429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 6,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.376923,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 6,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.57,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 6,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.779286,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 6,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.354667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 6,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.964,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 6,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.254545,
+    "sampleCount": 22
+  },
+  {
+    "skuId": 6,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.034,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 6,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.141538,
+    "sampleCount": 26
+  },
+  {
+    "skuId": 6,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.119091,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 6,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.148571,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 6,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.1625,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 6,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.401818,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 6,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.401818,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 6,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.131429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 6,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.851429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 7,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.675,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 7,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.227857,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 7,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.84,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 7,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.552667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 7,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.513,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 7,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.903636,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 7,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.486,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 7,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.992308,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 7,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 14.912667,
+    "sampleCount": 30
+  },
+  {
+    "skuId": 7,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.02,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 7,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.262857,
+    "sampleCount": 28
+  },
+  {
+    "skuId": 7,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.029231,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 7,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.194167,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 7,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.938667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 7,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.508462,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 7,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 18.008333,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 7,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 15.382,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 7,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 17.790909,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 8,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.041,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 8,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.075,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 8,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.136923,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 8,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.943333,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 8,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.9075,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 8,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.167273,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 8,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 20.932857,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 8,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.366667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 8,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.552857,
+    "sampleCount": 28
+  },
+  {
+    "skuId": 8,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.386154,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 8,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 20.851818,
+    "sampleCount": 22
+  },
+  {
+    "skuId": 8,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.675455,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 8,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.026429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 8,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.676667,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 8,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.638667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 8,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.260667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 8,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.461667,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 8,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.198,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 9,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.09,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 9,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.807143,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 9,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.535,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 9,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.134667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 9,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.563571,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 9,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.758,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 9,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.459167,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 9,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.623571,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 9,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 20.967692,
+    "sampleCount": 26
+  },
+  {
+    "skuId": 9,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.216154,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 9,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.874,
+    "sampleCount": 30
+  },
+  {
+    "skuId": 9,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.999167,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 9,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 20.890667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 9,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.999286,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 9,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.232667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 9,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.5075,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 9,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.761538,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 9,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.580667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 10,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.897273,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 10,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.356,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 10,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 22.024667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 10,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.327692,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 10,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 20.849,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 10,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.14,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 10,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.462857,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 10,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.719091,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 10,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.153077,
+    "sampleCount": 26
+  },
+  {
+    "skuId": 10,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.488,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 10,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.320952,
+    "sampleCount": 21
+  },
+  {
+    "skuId": 10,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.846,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 10,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 20.385263,
+    "sampleCount": 19
+  },
+  {
+    "skuId": 10,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.444167,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 10,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.490714,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 10,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.751429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 10,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.573333,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 10,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.008,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 11,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.094167,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 11,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.446923,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 11,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 22.12,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 11,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.913077,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 11,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.021818,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 11,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.104,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 11,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 20.705,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 11,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.578571,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 11,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.856429,
+    "sampleCount": 28
+  },
+  {
+    "skuId": 11,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.568182,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 11,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.975833,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 11,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.206429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 11,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 20.97,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 11,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.075,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 11,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.42,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 11,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.328333,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 11,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 20.552667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 11,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.23,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 12,
+    "cityId": 1,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.315385,
+    "sampleCount": 13
+  },
+  {
+    "skuId": 12,
+    "cityId": 1,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.08,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 12,
+    "cityId": 2,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.796,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 12,
+    "cityId": 2,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.916364,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 12,
+    "cityId": 3,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.315833,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 12,
+    "cityId": 3,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.376429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 12,
+    "cityId": 4,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.773333,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 12,
+    "cityId": 4,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.217273,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 12,
+    "cityId": 5,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.477,
+    "sampleCount": 20
+  },
+  {
+    "skuId": 12,
+    "cityId": 5,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.212667,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 12,
+    "cityId": 6,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.117333,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 12,
+    "cityId": 6,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.186364,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 12,
+    "cityId": 7,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.5,
+    "sampleCount": 15
+  },
+  {
+    "skuId": 12,
+    "cityId": 7,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.676429,
+    "sampleCount": 14
+  },
+  {
+    "skuId": 12,
+    "cityId": 8,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 20.709,
+    "sampleCount": 10
+  },
+  {
+    "skuId": 12,
+    "cityId": 8,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 25.349091,
+    "sampleCount": 11
+  },
+  {
+    "skuId": 12,
+    "cityId": 9,
+    "channelId": 1,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 21.234167,
+    "sampleCount": 12
+  },
+  {
+    "skuId": 12,
+    "cityId": 9,
+    "channelId": 2,
+    "date": "2026-02-01T05:00:00.000Z",
+    "avgPrice": 24.433636,
+    "sampleCount": 11
+  }
+]

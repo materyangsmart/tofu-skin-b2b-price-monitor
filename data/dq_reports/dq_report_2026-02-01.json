@@ -1,0 +1,31 @@
+{
+  "date": "2026-02-01",
+  "summary": {
+    "totalRecords": 3013,
+    "issueRecords": 7,
+    "issueRate": "0.23%"
+  },
+  "statusDistribution": [
+    {
+      "status": "可比",
+      "count": 3006,
+      "percentage": "99.77%"
+    },
+    {
+      "status": "待人工标注",
+      "count": 7,
+      "percentage": "0.23%"
+    }
+  ],
+  "topIssueReasons": [
+    {
+      "reason": "商品名包含多个别名: 千张、豆腐皮",
+      "count": 7
+    }
+  ],
+  "suspiciousSKUs": [],
+  "detailedIssues": {
+    "sameNameDifferentProduct": 7,
+    "missingUnitConversion": 0
+  }
+}

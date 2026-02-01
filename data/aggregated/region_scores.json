@@ -1,0 +1,182 @@
+[
+  {
+    "cityId": 5,
+    "cityName": "南京",
+    "province": "江苏",
+    "totalScore": 61.9,
+    "salesScore": 100,
+    "competitionScore": 50,
+    "priceLevelScore": 19.85,
+    "priceStabilityScore": 29.31,
+    "priority": "P1",
+    "recommendation": "推荐进入，市场潜力较大",
+    "reasons": "销量代理指标高（2824880），市场需求旺盛；平均价格较低（18.83元/kg），价格竞争激烈；价格波动大，市场尚不稳定",
+    "rawData": {
+      "totalSalesProxy": "2824880",
+      "channelCount": 2,
+      "skuCount": 12,
+      "avgPrice": 18.83,
+      "priceVolatility": 0.2025
+    }
+  },
+  {
+    "cityId": 4,
+    "cityName": "镇江",
+    "province": "江苏",
+    "totalScore": 45.3,
+    "salesScore": 15.34,
+    "competitionScore": 50,
+    "priceLevelScore": 85.6,
+    "priceStabilityScore": 70.47,
+    "priority": "P2",
+    "recommendation": "可考虑进入，需进一步调研",
+    "reasons": "销量代理指标较低（1887380），需谨慎评估市场容量；平均价格较高（19.45元/kg），市场接受度好；价格波动小，市场成熟稳定",
+    "rawData": {
+      "totalSalesProxy": "1887380",
+      "channelCount": 2,
+      "skuCount": 12,
+      "avgPrice": 19.45,
+      "priceVolatility": 0.1949
+    }
+  },
+  {
+    "cityId": 6,
+    "cityName": "嘉兴",
+    "province": "浙江",
+    "totalScore": 44.59,
+    "salesScore": 73.97,
+    "competitionScore": 50,
+    "priceLevelScore": 0,
+    "priceStabilityScore": 0,
+    "priority": "P2",
+    "recommendation": "可考虑进入，需进一步调研",
+    "reasons": "销量代理指标高（2536658），市场需求旺盛；平均价格较低（18.64元/kg），价格竞争激烈；价格波动大，市场尚不稳定",
+    "rawData": {
+      "totalSalesProxy": "2536658",
+      "channelCount": 2,
+      "skuCount": 12,
+      "avgPrice": 18.64,
+      "priceVolatility": 0.2079
+    }
+  },
+  {
+    "cityId": 8,
+    "cityName": "宁波",
+    "province": "浙江",
+    "totalScore": 42.97,
+    "salesScore": 6.82,
+    "competitionScore": 50,
+    "priceLevelScore": 95.34,
+    "priceStabilityScore": 61.71,
+    "priority": "P2",
+    "recommendation": "可考虑进入，需进一步调研",
+    "reasons": "销量代理指标较低（1793027），需谨慎评估市场容量；平均价格较高（19.54元/kg），市场接受度好",
+    "rawData": {
+      "totalSalesProxy": "1793027",
+      "channelCount": 2,
+      "skuCount": 12,
+      "avgPrice": 19.54,
+      "priceVolatility": 0.1965
+    }
+  },
+  {
+    "cityId": 7,
+    "cityName": "杭州",
+    "province": "浙江",
+    "totalScore": 42.35,
+    "salesScore": 10.53,
+    "competitionScore": 50,
+    "priceLevelScore": 65.72,
+    "priceStabilityScore": 100,
+    "priority": "P2",
+    "recommendation": "可考虑进入，需进一步调研",
+    "reasons": "销量代理指标较低（1834048），需谨慎评估市场容量；价格波动小，市场成熟稳定",
+    "rawData": {
+      "totalSalesProxy": "1834048",
+      "channelCount": 2,
+      "skuCount": 12,
+      "avgPrice": 19.26,
+      "priceVolatility": 0.1895
+    }
+  },
+  {
+    "cityId": 2,
+    "cityName": "无锡",
+    "province": "江苏",
+    "totalScore": 39.78,
+    "salesScore": 0,
+    "competitionScore": 50,
+    "priceLevelScore": 100,
+    "priceStabilityScore": 47.75,
+    "priority": "P3",
+    "recommendation": "暂不推荐，市场条件不成熟",
+    "reasons": "销量代理指标较低（1717487），需谨慎评估市场容量；平均价格较高（19.59元/kg），市场接受度好",
+    "rawData": {
+      "totalSalesProxy": "1717487",
+      "channelCount": 2,
+      "skuCount": 12,
+      "avgPrice": 19.59,
+      "priceVolatility": 0.1991
+    }
+  },
+  {
+    "cityId": 9,
+    "cityName": "金华",
+    "province": "浙江",
+    "totalScore": 38.82,
+    "salesScore": 18.9,
+    "competitionScore": 50,
+    "priceLevelScore": 53.3,
+    "priceStabilityScore": 56.04,
+    "priority": "P3",
+    "recommendation": "暂不推荐，市场条件不成熟",
+    "reasons": "销量代理指标较低（1926747），需谨慎评估市场容量",
+    "rawData": {
+      "totalSalesProxy": "1926747",
+      "channelCount": 2,
+      "skuCount": 12,
+      "avgPrice": 19.15,
+      "priceVolatility": 0.1976
+    }
+  },
+  {
+    "cityId": 1,
+    "cityName": "苏州",
+    "province": "江苏",
+    "totalScore": 35.89,
+    "salesScore": 2.16,
+    "competitionScore": 50,
+    "priceLevelScore": 70.88,
+    "priceStabilityScore": 58.5,
+    "priority": "P3",
+    "recommendation": "暂不推荐，市场条件不成熟",
+    "reasons": "销量代理指标较低（1741407），需谨慎评估市场容量；平均价格较高（19.31元/kg），市场接受度好",
+    "rawData": {
+      "totalSalesProxy": "1741407",
+      "channelCount": 2,
+      "skuCount": 12,
+      "avgPrice": 19.31,
+      "priceVolatility": 0.1971
+    }
+  },
+  {
+    "cityId": 3,
+    "cityName": "常州",
+    "province": "江苏",
+    "totalScore": 32.72,
+    "salesScore": 1.5,
+    "competitionScore": 50,
+    "priceLevelScore": 62.14,
+    "priceStabilityScore": 46.95,
+    "priority": "P3",
+    "recommendation": "暂不推荐，市场条件不成熟",
+    "reasons": "销量代理指标较低（1734116），需谨慎评估市场容量",
+    "rawData": {
+      "totalSalesProxy": "1734116",
+      "channelCount": 2,
+      "skuCount": 12,
+      "avgPrice": 19.23,
+      "priceVolatility": 0.1993
+    }
+  }
+]

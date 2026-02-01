@@ -1,0 +1,160 @@
+{
+  "version": "1.0",
+  "frozen_at": "2026-02-01",
+  "cities": [
+    { "id": 1, "name": "苏州", "province": "江苏" },
+    { "id": 2, "name": "无锡", "province": "江苏" },
+    { "id": 3, "name": "常州", "province": "江苏" },
+    { "id": 4, "name": "镇江", "province": "江苏" },
+    { "id": 5, "name": "南京", "province": "江苏" },
+    { "id": 6, "name": "嘉兴", "province": "浙江" },
+    { "id": 7, "name": "杭州", "province": "浙江" },
+    { "id": 8, "name": "宁波", "province": "浙江" },
+    { "id": 9, "name": "金华", "province": "浙江" }
+  ],
+  "channels": [
+    { "id": 1, "name": "1688", "tier": "1", "type": "B2B" },
+    { "id": 2, "name": "京东", "tier": "1", "type": "B2C" },
+    { "id": 3, "name": "拼多多", "tier": "2", "type": "B2C" },
+    { "id": 4, "name": "抖音", "tier": "3", "type": "O2O" },
+    { "id": 5, "name": "美团", "tier": "3", "type": "O2O" },
+    { "id": 6, "name": "盒马", "tier": "3", "type": "O2O" },
+    { "id": 7, "name": "叮咚", "tier": "3", "type": "O2O" }
+  ],
+  "skus": [
+    {
+      "id": 1,
+      "product_type": "千张",
+      "product_form": "鲜",
+      "storage_method": "冷藏",
+      "packaging": "散装",
+      "net_weight_g": 1000,
+      "price_per_kg_base": 1.0,
+      "description": "千张-鲜-冷藏-散装-1kg"
+    },
+    {
+      "id": 2,
+      "product_type": "千张",
+      "product_form": "鲜",
+      "storage_method": "冷藏",
+      "packaging": "袋装",
+      "net_weight_g": 500,
+      "price_per_kg_base": 1.0,
+      "description": "千张-鲜-冷藏-袋装-500g"
+    },
+    {
+      "id": 3,
+      "product_type": "千张",
+      "product_form": "鲜",
+      "storage_method": "冷藏",
+      "packaging": "袋装",
+      "net_weight_g": 1000,
+      "price_per_kg_base": 1.0,
+      "description": "千张-鲜-冷藏-袋装-1kg"
+    },
+    {
+      "id": 4,
+      "product_type": "千张",
+      "product_form": "鲜",
+      "storage_method": "冷藏",
+      "packaging": "袋装",
+      "net_weight_g": 2000,
+      "price_per_kg_base": 1.0,
+      "description": "千张-鲜-冷藏-袋装-2kg"
+    },
+    {
+      "id": 5,
+      "product_type": "千张",
+      "product_form": "鲜",
+      "storage_method": "冷藏",
+      "packaging": "袋装",
+      "net_weight_g": 5000,
+      "price_per_kg_base": 1.0,
+      "description": "千张-鲜-冷藏-袋装-5kg"
+    },
+    {
+      "id": 6,
+      "product_type": "千张",
+      "product_form": "偏干",
+      "storage_method": "常温",
+      "packaging": "袋装",
+      "net_weight_g": 500,
+      "price_per_kg_base": 1.0,
+      "description": "千张-偏干-常温-袋装-500g"
+    },
+    {
+      "id": 7,
+      "product_type": "千张",
+      "product_form": "偏干",
+      "storage_method": "常温",
+      "packaging": "袋装",
+      "net_weight_g": 1000,
+      "price_per_kg_base": 1.0,
+      "description": "千张-偏干-常温-袋装-1kg"
+    },
+    {
+      "id": 8,
+      "product_type": "千张结",
+      "product_form": "鲜",
+      "storage_method": "冷藏",
+      "packaging": "袋装",
+      "net_weight_g": 200,
+      "price_per_kg_base": 1.0,
+      "description": "千张结-鲜-冷藏-袋装-200g"
+    },
+    {
+      "id": 9,
+      "product_type": "千张结",
+      "product_form": "鲜",
+      "storage_method": "冷藏",
+      "packaging": "袋装",
+      "net_weight_g": 500,
+      "price_per_kg_base": 1.0,
+      "description": "千张结-鲜-冷藏-袋装-500g"
+    },
+    {
+      "id": 10,
+      "product_type": "千张结",
+      "product_form": "鲜",
+      "storage_method": "冷藏",
+      "packaging": "袋装",
+      "net_weight_g": 1000,
+      "price_per_kg_base": 1.0,
+      "description": "千张结-鲜-冷藏-袋装-1kg"
+    },
+    {
+      "id": 11,
+      "product_type": "千张结",
+      "product_form": "鲜",
+      "storage_method": "冷藏",
+      "packaging": "袋装",
+      "net_weight_g": 2000,
+      "price_per_kg_base": 1.0,
+      "description": "千张结-鲜-冷藏-袋装-2kg"
+    },
+    {
+      "id": 12,
+      "product_type": "千张结",
+      "product_form": "鲜",
+      "storage_method": "冷藏",
+      "packaging": "袋装",
+      "net_weight_g": 5000,
+      "price_per_kg_base": 1.0,
+      "description": "千张结-鲜-冷藏-袋装-5kg"
+    }
+  ],
+  "sku_aliases": [
+    { "sku_id": 1, "alias": "百叶", "source": "通用" },
+    { "sku_id": 1, "alias": "豆腐皮", "source": "通用" },
+    { "sku_id": 1, "alias": "干豆腐", "source": "通用" },
+    { "sku_id": 1, "alias": "千张皮", "source": "1688" },
+    { "sku_id": 8, "alias": "千张结", "source": "通用" },
+    { "sku_id": 8, "alias": "豆腐结", "source": "京东" }
+  ],
+  "unit_conversion_rules": {
+    "g_to_kg": 0.001,
+    "斤_to_kg": 0.5,
+    "两_to_kg": 0.05,
+    "件_default_g": 500
+  }
+}
