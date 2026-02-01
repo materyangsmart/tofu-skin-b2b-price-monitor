@@ -97,7 +97,8 @@ export type InsertStore = typeof stores.$inferInsert;
 export const channels = mysqlTable("channels", {
   id: int("id").autoincrement().primaryKey(),
   name: varchar("name", { length: 50 }).notNull().unique(),
-  tier: mysqlEnum("tier", ["1", "2", "3"]).notNull(), // 优先级分层
+  tier: int("tier").notNull().default(3), // 优先级分层（1=最高优先级，数字越大优先级越低）
+  type: varchar("type", { length: 50 }), // 渠道类型（B2B_VERTICAL/B2C_RETAIL/B2C_ECOMMERCE）
   apiEnabled: boolean("apiEnabled").default(false), // 是否启用API采集
   crawlerEnabled: boolean("crawlerEnabled").default(false), // 是否启用爬虫采集
   createdAt: timestamp("createdAt").defaultNow().notNull(),
@@ -126,6 +127,14 @@ export const priceRecords = mysqlTable("priceRecords", {
   sourceUrl: text("sourceUrl"), // 原始商品链接
   sourceSkuId: varchar("sourceSkuId", { length: 100 }), // 渠道内商品ID
   sourceUrlHash: varchar("sourceUrlHash", { length: 64 }), // URL哈希（用于去重）
+  requestMethod: varchar("requestMethod", { length: 20 }), // 请求方式（api/crawler/mock）
+  
+  // B端业务字段
+  pricingContext: mysqlEnum("pricingContext", ["集采价", "合同价", "公开价", "活动价", "未知"]).default("未知"), // 价格语境
+  accountRole: mysqlEnum("accountRole", ["食堂", "餐饮", "企业", "个人", "未知"]).default("未知"), // 账户角色
+  deliveryIncluded: boolean("deliveryIncluded").default(false), // 是否含配送
+  deliveryFeeNote: varchar("deliveryFeeNote", { length: 200 }), // 配送费口径说明
+  
   salesProxy: int("salesProxy").default(0), // 销量代理指标（评价数/月销标识）
   stockStatus: mysqlEnum("stockStatus", ["有货", "无货", "缺货"]).default("有货"),
   dqStatus: mysqlEnum("dqStatus", ["可比", "不可比", "待人工标注"]).default("待人工标注"), // 数据质量标注

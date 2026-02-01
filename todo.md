@@ -75,6 +75,26 @@
 - [x] 实现筛选功能（城市/渠道/SKU）
 - [ ] 实现回溯功能（点击图表回溯到原始记录）
 
+## P2→P3必须验收点（3个关键验收点）
+
+### 1. 数据来源证明（必须）
+- [x] 为priceRecords表添加回溯字段：sourceUrl、sourceSkuId、sourceUrlHash、requestMethod、collectedAt
+- [x] 生成抽样10条的回溯证据报告（DATA_TRACEABILITY_REPORT）
+- [x] 验证：所有可比数据回溯信息完整度100%
+- [x] 创建DATA_SOURCE_PROOF.md文档
+
+### 2. 连续采集验证（必须）
+- [ ] 实现定时任务（每天9:00、16:00）
+- [ ] 启动连续7天采集
+- [ ] 监控断档率<5%
+- [ ] 生成连续采集验证报告
+
+### 3. 销量代理可解释（必须）
+- [ ] 说明每个平台的销量代理字段来源
+- [ ] 说明缺失值处理方式
+- [ ] 说明归一化方法
+- [ ] 生成销量代理字段说明文档
+
 ## P3任务：预警系统（最小版）
 
 - [ ] 低价预警（低于30天P10或成本阈值）
@@ -118,3 +138,68 @@
 - [ ] 编写使用文档
 - [ ] 准备演示数据
 - [ ] 系统交付验收
+
+## 战略调整：从电商观察转向B端垂直优先（2026-02-01）
+
+### P1：渠道分层重构 + 数据模型扩展
+
+#### P1.1 重构渠道分层配置
+- [x] 更新channels表：将Tier1改为B端垂直平台（望家欢/菜亿箰/美菜/快驴）
+- [x] 更新channels表：将Tier2改为零售到家观察层（叮咆）
+- [x] 更新channels表：将Tier3改为电商观察层（京东/抖音，低权重）
+- [x] 删除或降级1688渠道（从Tier1移除）
+- [x] 更新渠道优先级配置文件
+
+#### P1.2 扩展数据库schema
+- [x] 为priceRecords表添加pricingContext字段（集采价/合同价/公开价/活动价/未知）
+- [x] 为priceRecords表添加accountRole字段（食堂/餐饮/企业/个人/未知）
+- [x] 为priceRecords表添加deliveryIncluded字段（是否含配送）
+- [x] 为priceRecords表添加deliveryFeeNote字段（配送费口径说明）
+- [x] 推送数据库schema更新（直接SQL执行）
+- [x] 更新schema.ts文件记录新字段
+
+#### P1.3 更新采集脚本支持新字段和B端平台
+- [x] 扩展collector_enhanced.mjs支持B端业务字段
+- [x] 创建collect_b2b_mock.mjs生成B端模拟数据
+- [x] 生成432条B端模拟数据（9城×4渠道×12SKU）
+- [x] 验证数据质量：pricingContext/accountRole/deliveryIncluded字段填充正常
+- [ ] 研究望家欢平台真实数据获取方式（待真实API接入）
+- [ ] 研究菜亿箰平台真实数据获取方式（待真实API接入）
+- [ ] 研究美菜平台真实数据获取方式（待真实API接入）
+- [ ] 研究快驴平台真实数据获取方式（待真实API接入）
+
+### P2：区域评分模型重构
+
+#### P2.1 重构区域评分模型（从销量代理改为B端可得指标）
+- [ ] 实现"平台覆盖密度"指标（40%权重）- 该城是否可下单/可配送
+- [ ] 实现"可比SKU覆盖率"指标（30%权重）- 同一规格在多渠道可比的比例
+- [ ] 实现"报价稳定性"指标（20%权重）- 波动率、缺货频率
+- [ ] 实现"价差空间"指标（10%权重）- B端价 vs 到家价的价差
+- [ ] 创建score-regions-v3.ts脚本（基于B端可得指标）
+- [ ] 验证：9城评分结果合理性检查
+
+#### P2.2 更新前端展示逻辑和文档
+- [ ] 更新RegionScore.tsx页面展示两套评分体系
+- [ ] 显示置信度标识（HIGH/MEDIUM/LOW）
+- [ ] 添加“缺少Tier2数据”提示
+- [ ] 更新PROJECT_SUMMARY_REPORT.md文档
+- [x] 创建B2B_AVAILABILITY_METHODOLOGY.md文档
+- [x] 创建STRATEGY_SHIFT_REPORT.md文档
+
+### Checkpoint 3：动销代理指标说明（调整为B端可得指标）
+- [x] 创建B2B_AVAILABILITY_METHODOLOGY.md文档
+- [x] 文档化平台覆盖密度计算方法
+- [x] 文档化可比SKU覆盖率计算方法
+- [x] 文档化报价稳定性计算方法
+- [x] 文档化价差空间计算方法（含启用门槛）
+- [x] 创建STRATEGY_SHIFT_REPORT.md战略调整报告
+
+#### P2.1.1 指标缺失处理与两套评分（紧急优化）
+- [x] 实现指标缺失处理：price_gap_score = NA（不是0分）
+- [x] 实现权重归一化：当price_gap缺失时，40/30/20 → 44.44/33.33/22.22
+- [x] 输出coverage_flags：tier2_missing、tier2_sample_size、score_confidence
+- [x] 实现Score_v1（B端进入优先级）：只基于Tier 1的3个指标
+- [x] 实现Score_v2（综合利润空间机会）：包含价差空间，需达到数据门槛
+- [x] 定义启用价差空间的数据门槛：≥168条可比记录 + Tier2可比率≥70%
+- [x] 创建calculate_region_score_v3_final.mjs脚本
+- [x] 验证：Score_v1和Score_v2分开输出，缺失时显示提示

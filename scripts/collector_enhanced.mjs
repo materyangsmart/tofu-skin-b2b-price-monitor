@@ -175,6 +175,21 @@ async function mockCollector(cityId, cityName, channelId, channelName) {
       // 生成销量代理指标
       const salesProxy = Math.floor(1000 + Math.random() * 10000);
       
+      // 生成B端业务字段
+      const isB2B = ['1688', '望家欢', '菜亿箰', '美菜', '快驴'].includes(channelName);
+      const pricingContext = isB2B 
+        ? ['集采价', '合同价', '公开价'][Math.floor(Math.random() * 3)]
+        : ['公开价', '活动价'][Math.floor(Math.random() * 2)];
+      
+      const accountRole = isB2B
+        ? ['食堂', '餐饮', '企业'][Math.floor(Math.random() * 3)]
+        : '个人';
+      
+      const deliveryIncluded = isB2B ? (Math.random() > 0.3) : false; // B端70%含配送
+      const deliveryFeeNote = deliveryIncluded 
+        ? '免费配送' 
+        : (isB2B ? `配送费另计，约${(5 + Math.random() * 10).toFixed(0)}元` : null);
+      
       // 生成URL
       const sourceUrl = `https://${channelName}.com/item/${sku.id}_${cityId}_${i}.html`;
       const sourceUrlHash = generateUrlHash(sourceUrl);
@@ -197,6 +212,11 @@ async function mockCollector(cityId, cityName, channelId, channelName) {
         sourceUrl,
         sourceSkuId: `${channelName}_${sku.id}_${cityId}_${i}`,
         sourceUrlHash,
+        requestMethod: 'mock',
+        pricingContext,
+        accountRole,
+        deliveryIncluded,
+        deliveryFeeNote,
         salesProxy,
         stockStatus: '有货',
         collectedAt: new Date().toISOString()
